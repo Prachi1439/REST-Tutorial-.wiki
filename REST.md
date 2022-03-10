@@ -1,0 +1,59 @@
+REST For Beginners
+
+Table of content
+
+1.  [What is REST ?](#What-is-REST?)
+
+# What is REST?
+
+**REST** stands for **RE**presentational **S**tate **T**ransfer. It is an architectural style for **Distributed Hypermedia System** and not a standard or protocol. Hence, it can be implemented in variety of ways. 
+
+REST has its own guiding principle and constraints that must be satisfied if a service interface needs to be referred to as **RESTful**. 
+A **REST API** or **RESTful** is an application programming interface. 
+
+## 1. **Guiding principles of REST**
+
+Six guiding principles of REST :
+
+### 1.1 Uniform Interface
+
+Uniform interface simplifies overall system architecture and improves visibility. It can be achieved by,
+
+* Identification of resources
+* Manipulation of resources through representation.
+* Self-descriptive messages
+* Hypermedia as the engine of application state
+
+### 1.2 Client-server
+
+The client-server design pattern enforces the separation of concerns. This helps the client and the server components evolve independently. 
+
+### 1.3 Stateless
+
+Statelessness ensures that each request from the client to the server contains all of the necessary information that can help to understand and complete the request.
+
+### 1.4 Cacheable 
+
+The cacheable response gives the client application the right to reuse the response data later for equivalent requests for a specified period.
+
+### 1.5 Layered system
+
+The layered system style allows an architecture to be composed of hierarchical layers by constraining component behavior.
+
+### 1.6 Code on demand 
+
+REST allows client functionality to extend by downloading and executing applets or scripts. 
+
+# 1. What is Resource
+
+A **Resource** is a key **abstraction of information** in REST. It can be a document or image, a temporal service, a collection of other resources, or a non-virtual object. The state of the resource, at any given point, is knowns as resource representation.
+
+![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
+
+
+
+  
+
+
+
+
