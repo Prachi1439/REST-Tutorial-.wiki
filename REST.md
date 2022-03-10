@@ -4,14 +4,16 @@ Table of content
 
 1.  [What is REST ?](#What-is-REST?)
 
-# What is REST?
+1. # What is REST?
 
-**REST** stands for **RE**presentational **S**tate **T**ransfer. It is an architectural style for **Distributed Hypermedia System** and not a standard or protocol. Hence, it can be implemented in variety of ways. 
+**REST** stands for **RE**presentational **S**tate **T**ransfer. It is an architectural style for **Distributed Hypermedia System** and not a standard or protocol. Hence, it can be implemented in a variety of ways. 
+
+A **REST API** or **RESTful** is an application programming interface
 
 REST has its own guiding principle and constraints that must be satisfied if a service interface needs to be referred to as **RESTful**. 
 
+![Rest API](https://github.com/Prachi1439/REST-Tutorial-/blob/main/What-is-Rest-API-02-1.jpg)e. 
 
-A **REST API** or **RESTful** is an application programming interface. 
 
 ## 1. **Guiding principles of REST**
 
@@ -46,15 +48,33 @@ The layered system style allows an architecture to be composed of hierarchical l
 
 REST allows client functionality to extend by downloading and executing applets or scripts. 
 
+
+***
+
+
 # 1. What is Resource
 
 A **Resource** is a key **abstraction of information** in REST. It can be a document or image, a temporal service, a collection of other resources, or a non-virtual object. The state of the resource, at any given point, is knowns as resource representation.
 
 ![Concept Resource](https://github.com/Prachi1439/REST-Tutorial-/blob/main/conceptsresource.png)
 
+## Resource representation
+
 The resource representations are consist of **DATA**, a **METADATA** that describes the Data, and **hypermedia links**. It is similar to an object instance in an object-oriented programming language.
 
-## Data
+### Data 
+
+The resource is first identified using Resource Identifiers. Once identified it can be represented in any standard format such as Text, JSON, or XML. This will help the server send the resource in a given format that can be easily understood by the client.
+
+For e.g here user is a resource that is represented in XML format
+
+<user>
+   <id>1</id> 
+   <name>Mahesh</name>
+   <profession>Teacher</profession> 
+</user>  
+
+
 
 
   
