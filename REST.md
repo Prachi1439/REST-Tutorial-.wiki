@@ -9,6 +9,8 @@ Table of content
 **REST** stands for **RE**presentational **S**tate **T**ransfer. It is an architectural style for **Distributed Hypermedia System** and not a standard or protocol. Hence, it can be implemented in variety of ways. 
 
 REST has its own guiding principle and constraints that must be satisfied if a service interface needs to be referred to as **RESTful**. 
+
+
 A **REST API** or **RESTful** is an application programming interface. 
 
 ## 1. **Guiding principles of REST**
@@ -48,8 +50,11 @@ REST allows client functionality to extend by downloading and executing applets 
 
 A **Resource** is a key **abstraction of information** in REST. It can be a document or image, a temporal service, a collection of other resources, or a non-virtual object. The state of the resource, at any given point, is knowns as resource representation.
 
-![Data Transfer](https://github.com/Prachi1439/XML-Tutorial/blob/main/XML1.png)
+![Concept Resource](https://github.com/Prachi1439/REST-Tutorial-/blob/main/conceptsresource.png)
 
+The resource representations are consist of **DATA**, a **METADATA** that describes the Data, and **hypermedia links**. It is similar to an object instance in an object-oriented programming language.
+
+## Data
 
 
   
