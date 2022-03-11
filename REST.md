@@ -68,10 +68,10 @@ The resource is first identified using Resource Identifiers. Once identified it 
 
 For e.g here user is a resource that is represented in XML format
 
-<user>
+ <user>
    <id>1</id> 
    <name>Mahesh</name>
-   <profession>Teacher</profession> 
+   <profession>Teacher</profession>
 </user>  
 
 
